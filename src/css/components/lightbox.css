@@ -1,43 +1,30 @@
 /**
 * Lightbox
 */
+
 img[data-full-img] {
   cursor: pointer;
 }
 
 #lightbox {
-  padding: 0;
-  border: none;
-  border-radius: 8px;
-  background: transparent;
-  max-width: 90vw;
-  max-height: 90vh;
 }
-
 #lightbox[open] {
-  animation: zoom-in 600ms ease-out;
+  animation: zoom 600ms;
 }
-
-@keyframes zoom-in {
+@keyframes zoom {
   from {
     transform: scale(0.1);
   }
 }
 
 dialog#lightbox::backdrop {
-  background-color: rgb(0 0 0 / 0.75);
-  animation: fade-in 3s ease;
+  animation: fade 3s;
 }
-
-@keyframes fade-in {
+@keyframes fade {
   from {
     opacity: 0;
   }
 }
 
 #lightbox img {
-  display: block;
-  max-width: 90vw;
-  max-height: 85vh;
-  object-fit: contain;
 }
