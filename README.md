@@ -1,7 +1,6 @@
 - nom : Tan
 - prénom : Mathis
-- URL Netlify : sae105-r112-tp5-tan-mathis-main.netlify.app
-
+- URL Netlify : https://sae105-r112-tp5-tan-mathis-main.netlify.app/
 # Travail
 
 N'oublier pas votre nom, prénom et l'URL de publication Netlify...
