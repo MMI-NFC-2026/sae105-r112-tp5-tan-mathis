@@ -1,3 +1,30 @@
 /**
 * Lightbox
 */
+
+img[data-full-img] {
+  cursor: pointer;
+}
+
+#lightbox {
+}
+#lightbox[open] {
+  animation: zoom 600ms;
+}
+@keyframes zoom {
+  from {
+    transform: scale(0.1);
+  }
+}
+
+dialog#lightbox::backdrop {
+  animation: fade 3s;
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+#lightbox img {
+}
